@@ -133,6 +133,10 @@
 <a href="https://github.com/itzExtinct7">
   <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub profile" />
 </a>
+&nbsp;
+<a href="https://youtube.com/@itzextinct7">
+  <img src="https://img.shields.io/badge/YOUTUBE-Subscribe%20to%20my%20channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe to my YouTube channel" />
+</a>
 
 <p><sub>Open to connecting with developers and fellow builders.</sub></p>
 
