@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:7C3AED&height=150&section=header" width="100%" alt="Abstract purple gradient banner" />
-
 <p>
   <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
 </p>
