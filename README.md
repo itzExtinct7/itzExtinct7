@@ -18,25 +18,6 @@
 - 🚀 I enjoy building projects, experimenting with new tools and improving my skills
 
 
-## 🛠️ Currently Building
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎵 Discord Music Bots</h3>
-      <p align="center">Developing and improving music bot experiences, including <strong>Laffey Music Bot</strong>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎧 Lavalink Infrastructure</h3>
-      <p align="center">Working on public Lavalink hosting and reliable audio infrastructure for Discord bot developers.</p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
 ---
 
 ## 🚀 Featured Projects
