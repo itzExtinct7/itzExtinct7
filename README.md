@@ -92,8 +92,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itzExtinct7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzExtinct7&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=itzExtinct7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itzExtinct7&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <br/><br/>
 
@@ -105,11 +105,11 @@
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=itzExtinct7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itzExtinct7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=itzExtinct7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.screw-handles.workers.dev/?username=itzExtinct7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub trophies" />
 
 </div>
 
