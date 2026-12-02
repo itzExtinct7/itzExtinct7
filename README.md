@@ -56,30 +56,7 @@
 
 ---
 
----
-
-## 🏗️ Project Architecture
-
-A high-level view of how a Discord music bot uses the public Lavalink node, with service health monitored separately.
-
-```mermaid
-flowchart TD
-    A["Discord User"] --> B["Discord Music Bot"]
-    B <-->|"Player control / audio connection"| C["Lavalink Client"]
-    C <-->|"WebSocket & REST"| D["Free Lavalink Node"]
-    D -->|"Audio"| E["Discord Voice"]
-    F["Status Monitor"] -.->|"Health checks"| D
-```
-
-- **Discord Bot:** Receives music commands and manages the player experience.
-- **Lavalink Node:** Handles audio playback for connected bot clients.
-- **Status Monitor:** Provides a separate view of node availability and health.
-
-[View Free Lavalink Node Status](https://status.freelavalinkvinster.in)
-
----
-
-## 🧰 Languages & Tools
+## 🧰 Languages & Tools/
 
 <div align="center">
 
