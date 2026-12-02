@@ -48,7 +48,7 @@
         <img src="https://img.shields.io/badge/Infrastructure-Hosting-334155?style=flat-square" alt="Hosting infrastructure" />
       </p>
       <p align="center">
-        <a href="https://freelavalinkvinster.in"><img src="https://img.shields.io/badge/Visit%20Project-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Free Lavalink" /></a>
+        <a href="https://status.freelavalinkvinster.in"><img src="https://img.shields.io/badge/Visit%20Project-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Free Lavalink" /></a>
       </p>
     </td>
   </tr>
