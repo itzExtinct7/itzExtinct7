@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563eb,100:06b6d4&height=190&section=header&text=VINSTER&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=Developer%20%7C%20Discord%20Bot%20Developer&descAlignY=62&descSize=15" width="100%" alt="VINSTER profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:7C3AED&height=190&section=header&text=MR%20EXTINCT%20CODES&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Bot%20Builder&descAlignY=60&descSize=16&descColor=DDD6FE" width="100%" alt="MR EXTINCT CODES banner" />
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
 </p>
 
 </div>
@@ -141,10 +141,10 @@
 
 <div align="center">
 
-### 💙 Thanks for visiting!
+### 💜 Thanks for visiting!
 
 *Keep learning. Keep building. Keep creating.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:111827&height=100&section=footer" width="100%" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:312E81,100:09090B&height=100&section=footer" width="100%" alt="Footer banner" />
 
 </div>
