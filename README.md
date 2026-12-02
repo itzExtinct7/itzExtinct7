@@ -37,7 +37,9 @@
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       </p>
       <p align="center">
-        <a href="https://discord.gg/MRbJCmv4YJ"><img src="https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Laffey Discord" /></a>
+        <a href="https://top.gg/bot/892490270703231036"><img src="https://img.shields.io/badge/VIEW%20BOT%20ON%20TOP.GG-FF3366?style=for-the-badge&logo=discord&logoColor=white" alt="View Laffey Music Bot on Top.gg" /></a>
+        <br/><br/>
+        <a href="https://discord.gg/MRbJCmv4YJ"><img src="https://img.shields.io/badge/JOIN%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Laffey Discord" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
