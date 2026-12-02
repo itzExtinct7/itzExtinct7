@@ -107,9 +107,6 @@
 
 <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itzExtinct7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
-<br/><br/>
-
-<img src="https://github-profile-trophy.screw-handles.workers.dev/?username=itzExtinct7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" alt="GitHub trophies" />
 
 </div>
 
