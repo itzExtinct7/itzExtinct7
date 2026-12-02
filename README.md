@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:7C3AED&height=190&section=header&text=MR%20EXTINCT%20CODES&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Bot%20Builder&descAlignY=60&descSize=16&descColor=DDD6FE" width="100%" alt="MR EXTINCT CODES banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:312E81,100:7C3AED&height=190&section=header&text=MR%20EXTINCT%20CODES&fontSize=38&fontColor=ffffff&fontAlignY=48" width="100%" alt="MR EXTINCT CODES banner" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" />
