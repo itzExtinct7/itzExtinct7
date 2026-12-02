@@ -8,7 +8,6 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/itzExtinct7?label=FOLLOWERS&style=for-the-badge&color=0891b2" alt="GitHub followers" />
 </p>
 
 </div>
