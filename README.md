@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563eb,100:06b6d4&height=190&section=header&text=MR%20EXTINCT%20CODES&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Bot%20Builder%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=15" width="100%" alt="MR EXTINCT CODES banner" />
 
-<a href="https://github.com/itzExtinct7">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Building+projects+and+learning+every+day;Currently+exploring+Python" alt="Typing introduction" />
-</a>
-
 <p>
   <img src="https://komarev.com/ghpvc/?username=itzextinct7&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
 </p>
@@ -106,7 +102,6 @@
 <br/><br/>
 
 <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itzExtinct7&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-
 
 </div>
 
